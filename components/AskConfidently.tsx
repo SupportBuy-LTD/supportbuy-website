@@ -74,12 +74,20 @@ function AskConfidently() {
           <div className="mt-4 mb-8">
             <ValueList />
           </div>
-          <ButtonLink
-            href="https://app.supportbuy.com/signup?u=CUSTOMER&m=STANDARD"
-            className="hover:bg-[#ccf546] w-fit px-5 py-3.5 rounded-[50px] bg-sb-secondary cursor-pointer flex items-center justify-center text-[17px] text-sb-primary h-[34px]"
-          >
-            Get Support Now
-          </ButtonLink>
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 flex-wrap w-full sm:w-fit">
+            <ButtonLink
+              href="https://app.supportbuy.com/signup?u=CUSTOMER&m=STANDARD"
+              className="hover:bg-[#ccf546] w-fit px-5 py-3.5 rounded-[50px] bg-sb-secondary cursor-pointer flex items-center justify-center text-[17px] text-sb-primary h-[34px]"
+            >
+              Get Support Now
+            </ButtonLink>
+            <ButtonLink
+              href="https://app.supportbuy.com/explore"
+              className="hover:bg-[#144419] w-fit px-5 py-3.5 rounded-[50px] bg-sb-primary cursor-pointer flex items-center justify-center text-[17px] text-sb-secondary-300 h-[34px]"
+            >
+              Find Someone to Support
+            </ButtonLink>
+          </div>
         </div>
       </div>
     </section>

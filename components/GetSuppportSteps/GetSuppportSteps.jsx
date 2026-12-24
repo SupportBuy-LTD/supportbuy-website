@@ -2,6 +2,7 @@ import React from "react";
 import { STEPSDATA } from "@/utils/data";
 import { ItemReveal } from "@/components/shared/ScrollReveal";
 import Steps from "./Steps";
+import ButtonLink from "../shared/ButtonLink";
 
 function GetSuppportSteps() {
   return (
@@ -34,6 +35,12 @@ function GetSuppportSteps() {
           </ItemReveal>
         ))}
       </div>
+      <ButtonLink
+        href="https://app.supportbuy.com/explore"
+        className="flex items-center justify-center whitespace-nowrap shrink-0 hover:bg-[#ccf546f1] w-full sm:w-fit px-7 rounded-[50px] bg-sb-secondary cursor-pointer text-[16px] sm:text-[17px] text-sb-primary h-[52px]"
+      >
+        See How it works
+      </ButtonLink>
     </section>
   );
 }
