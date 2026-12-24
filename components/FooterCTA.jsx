@@ -1,5 +1,3 @@
-import { Button } from "@heroui/button";
-import { IconPlayerPlayFilled } from "@tabler/icons-react";
 import ButtonLink from "./shared/ButtonLink";
 import {
   Modal,
@@ -9,6 +7,7 @@ import {
 } from "@heroui/modal";
 import ReactPlayer from "react-player";
 import { HEROVIDEO } from "@/utils/constants";
+import LandingPageHeroIcon from "./landing_page_hero_icon";
 
 function FooterCTA() {
   const {
@@ -43,7 +42,7 @@ function FooterCTA() {
           >
             Create Your First Campaign
           </ButtonLink>
-          <Button
+          {/* <Button
             onPress={onOpen}
             href="#"
             className="hover:bg-[#dfe7d8] lg:w-fit px-5 py-3.5 rounded-[50px] bg-sb-tertiary cursor-pointer text-[17px] text-sb-primary h-[50px] "
@@ -52,7 +51,16 @@ function FooterCTA() {
             <span>
               See How It Works
             </span>
-          </Button>
+          </Button> */}
+          <ButtonLink
+            href="https://app.supportbuy.com/explore"
+            className="flex items-center justify-center whitespace-nowrap shrink-0 hover:bg-[#dfe7d8] w-full sm:w-fit px-7 rounded-[50px] bg-sb-tertiary cursor-pointer text-[16px] sm:text-[17px] text-sb-primary h-[52px]"
+          >
+            <LandingPageHeroIcon />{" "}
+            <span className="whitespace-nowrap">
+              Explore Campaigns
+            </span>
+          </ButtonLink>
         </div>
       </section>
       <Modal

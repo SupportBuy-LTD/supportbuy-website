@@ -12,6 +12,8 @@ import {
   useDisclosure,
 } from "@heroui/modal";
 import { HEROVIDEO } from "@/utils/constants";
+import LandingPageHeroIcon from "./landing_page_hero_icon";
+import { redirect } from "next/navigation";
 
 function PersonalHeader() {
   const {
@@ -32,7 +34,12 @@ function PersonalHeader() {
             </span>
           </h1>
           <p className="text-[16px] sm:text-[17px] md:text-[18px] lg:text-[20px] xl:text-[21px] mt-6 text-sb-dark-one leading-[135%] max-w-[580px]">
-            SupportBuy lets your community help pay your bills, fees, and needs directly — no cash handovers, and no doubts about how it was spent.
+            SupportBuy lets your
+            community help pay your
+            bills, fees, and needs
+            directly — no cash
+            handovers, and no doubts
+            about how it was spent.
           </p>
           <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 flex-wrap w-full sm:w-fit">
             <ButtonLink
@@ -41,7 +48,7 @@ function PersonalHeader() {
             >
               Get Started Free
             </ButtonLink>
-            <Button
+            {/* <Button
               onPress={onOpen}
               className="flex items-center justify-center whitespace-nowrap shrink-0 hover:bg-[#ccf546f1] w-full sm:w-fit px-7 rounded-[50px] bg-sb-secondary cursor-pointer text-[16px] sm:text-[17px] text-sb-primary h-[52px]"
             >
@@ -49,7 +56,17 @@ function PersonalHeader() {
               <span className="whitespace-nowrap">
                 See How It Works
               </span>
-            </Button>
+            </Button> */}
+
+            <ButtonLink
+              href="https://app.supportbuy.com/explore"
+              className="flex items-center justify-center whitespace-nowrap shrink-0 hover:bg-[#ccf546f1] w-full sm:w-fit px-7 rounded-[50px] bg-sb-secondary cursor-pointer text-[16px] sm:text-[17px] text-sb-primary h-[52px]"
+            >
+              <LandingPageHeroIcon />{" "}
+              <span className="whitespace-nowrap">
+                Support someone
+              </span>
+            </ButtonLink>
           </div>
         </div>
         {/* Desktop / Tablet Image Container (600px+) */}
