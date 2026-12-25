@@ -82,6 +82,8 @@ function AskConfidently() {
               Get Support Now
             </ButtonLink>
             <ButtonLink
+              target="_blank"
+              rel="noopener noreferrer"
               href="https://app.supportbuy.com/explore"
               className="hover:bg-[#144419] w-fit px-5 py-3.5 rounded-[50px] bg-sb-primary cursor-pointer flex items-center justify-center text-[17px] text-sb-secondary-300 h-[34px]"
             >
