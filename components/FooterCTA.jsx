@@ -53,6 +53,8 @@ function FooterCTA() {
             </span>
           </Button> */}
           <ButtonLink
+            target="_blank"
+            rel="noopener noreferrer"
             href="https://app.supportbuy.com/explore"
             className="flex items-center justify-center whitespace-nowrap shrink-0 hover:bg-[#dfe7d8] w-full sm:w-fit px-7 rounded-[50px] bg-sb-tertiary cursor-pointer text-[16px] sm:text-[17px] text-sb-primary h-[52px]"
           >
